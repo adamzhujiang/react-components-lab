@@ -1,5 +1,7 @@
 import React from 'react';
 import './WeatherForecast.css';
+import WeatherData from './WeatherData';
+import WeatherIcon from './WeatherIcon';
 
 function WeatherForecast({ day, img, imgAlt, conditions, time }) {
   return (
